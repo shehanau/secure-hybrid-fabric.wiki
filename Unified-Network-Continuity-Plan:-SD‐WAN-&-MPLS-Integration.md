@@ -1,4 +1,4 @@
-# Universal SD-WAN Hub-and-Spoke Hybrid Failover
+# SD-WAN Hub-and-Spoke Hybrid Failover
 
 A modern, vendor-agnostic SD-WAN solution that provides intelligent, resilient connectivity across hybrid environments.
 
